@@ -60,7 +60,9 @@ See demo.py.
 You can also point the interpreter at any PNG you've painted yourself, 
 as long as its colours are close to the 18 standard ones and you tell it the pixel size of one codel:
 
+```python
 python interpreter.py my_program.png 20
+```
 
 `codel_size=1` (the default) treats every single pixel as its own codel,
 convenient for programmatically generated images like the ones
