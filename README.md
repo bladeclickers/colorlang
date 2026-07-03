@@ -1,3 +1,7 @@
+# colorlang
+
+this readme is ai but i actually made the code.
+
 There are 6 hues × 3 brightness levels, plus white (does nothing) and black (blocks further steps).
 
 hues: red -> yellow -> green -> cyan -> blue -> magenta -> (back to red)
