@@ -60,7 +60,7 @@ See demo.py.
 You can also point the interpreter at any PNG you've painted yourself, 
 as long as its colours are close to the 18 standard ones and you tell it the pixel size of one codel:
 
-```python
+```bash
 python interpreter.py my_program.png 20
 ```
 
